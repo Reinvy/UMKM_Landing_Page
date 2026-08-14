@@ -1,211 +1,542 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="UMKM Teri — olahan ikan teri homemade: botok teri, pepes teri, teri balado, dan rempeyek teri. Renyah, gurih, dan harganya bersahabat. Order mudah via WhatsApp." />
+    <meta name="theme-color" content="#0E2A52" />
 
-    <!-- Bootstrap CSS -->
-    <!-- <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" /> -->
-    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous" /> -->
-    <link href="bootstrap-4.5.2-dist/css/bootstrap.min.css" rel="stylesheet"/>
-    <!-- <link href="bootstrap-5.1.3-dist/css/bootstrap.min.css" rel="stylesheet"/> -->
+    <!-- Bootstrap CSS (lokal, tanpa CDN) -->
+    <link href="bootstrap-5.1.3-dist/css/bootstrap.min.css" rel="stylesheet" />
 
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Viga&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
 
-    <!-- fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Viga&display=swap" rel="stylesheet" />
-
-    <!-- my css -->
+    <!-- My CSS -->
     <link rel="stylesheet" type="text/css" href="style.css" />
 
-    <title>UMKM Teri</title>
+    <title>UMKM Teri — Renyahnya Laut, Hangatnya Masakan Rumah</title>
   </head>
 
   <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light">
+    <!-- ===== Navbar ===== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
       <div class="container">
-        <a class="navbar-brand" href="#">UMKM</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+        <a class="navbar-brand" href="#beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 9h8M8 13h6M12 21c-4.4 0-8-3.6-8-8V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7c0 4.4-3.6 8-8 8Z"/>
+            </svg>
+          </span>
+          UMKM <span class="brand-accent">Teri</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
 
         <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-          <div class="navbar-nav ml-auto">
-            <a class="nav-link active" href="#">Home <span class="sr-only">(current)</span></a>
+          <div class="navbar-nav ms-auto align-items-lg-center">
+            <a class="nav-link" href="#beranda">Beranda</a>
+            <a class="nav-link" href="#keunggulan">Keunggulan</a>
+            <a class="nav-link" href="#tentang">Tentang</a>
             <a class="nav-link" href="#manfaat">Manfaat</a>
-            <a class="nav-item nav-link" href="#produk">Produk</a>
-            <a class="nav-link" href="#about">About</a>
-            <a class="tombol btn btn-primary" href="https://wa.link/53sbnu">Contact Us</a>
+            <a class="nav-link" href="#produk">Produk</a>
+            <a class="nav-link" href="#cara-order">Cara Order</a>
+            <a class="btn btn-cta btn-nav-cta" href="https://wa.link/53sbnu" target="_blank" rel="noopener">Kontak Kami</a>
           </div>
         </div>
       </div>
     </nav>
-    <!-- Navbar -->
+    <!-- ===== /Navbar ===== -->
 
-    <!-- Jumbotron -->
-    <div class="jumbotron jumbotron-fluid">
+    <!-- ===== Hero ===== -->
+    <header class="hero" id="beranda">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-badge reveal">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 7.65l.78.77 7.64 7.64 7.64-7.64.78-.77a5.4 5.4 0 0 0 0-7.65Z"/>
+          </svg>
+          UMKM Olahan Ikan Teri Homemade
+        </span>
+        <h1 class="hero-title reveal">Renyahnya <span class="text-amber">Laut</span>,<br />Hangatnya Masakan Rumah</h1>
+        <p class="hero-subtitle reveal">
+          Botok, pepes, balado, hingga rempeyek — semua diracik dari ikan teri pilihan
+          yang dijemur langsung di bawah matahari, lalu diolah dengan resep rumahan penuh rasa.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="https://wa.link/53sbnu" target="_blank" rel="noopener" class="btn btn-cta btn-lg">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.668-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.1 12.1 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+            </svg>
+            Order Sekarang
+          </a>
+          <a href="#produk" class="btn btn-outline-light btn-lg">Lihat Produk</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="hero-stat"><strong>4</strong><span>Produk Unggulan</span></div>
+          <div class="hero-stat"><strong>24 Jam</strong><span>Layanan Pesanan</span></div>
+          <div class="hero-stat"><strong>100%</strong><span>Diolah Fresh</span></div>
+          <div class="hero-stat"><strong>Rp 8 rb</strong><span>Harga Mulai</span></div>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none">
+          <path d="M0,64 C240,100 480,0 720,32 C960,64 1200,96 1440,40 L1440,100 L0,100 Z"></path>
+        </svg>
+      </div>
+    </header>
+    <!-- ===== /Hero ===== -->
+
+    <!-- ===== Keunggulan ===== -->
+    <section class="keunggulan" id="keunggulan">
       <div class="container">
-        <h1 class="display-4">
-          Belanja <span>ikan teri</span> <br />
-          dengan <span>murah</span> hanya di sini.
-        </h1>
-        <a href="" class="btn btn-primary tombol">Order Sekarang</a>
-      </div>
-    </div>
-    <!-- Jumbotron -->
-
-    <!-- Container Body -->
-    <div class="container">
-      <!-- Panel Informasi -->
-      <div class="row justify-content-center">
-        <div class="col-10 info-panel">
-          <div class="row">
-            <div class="col-lg">
-              <img src="img/employee.png" alt="dd" class="float-left" />
+        <div class="row g-4 keunggulan-row">
+          <div class="col-md-4 reveal">
+            <div class="keunggulan-card">
+              <div class="icon-badge icon-badge-amber">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
               <h4>Layanan 24 Jam</h4>
-              <p>Lorem ipsum dolor sit amet.</p>
-            </div>
-            <div class="col-lg">
-              <img src="img/trolley.png" alt="dd" class="float-left" />
-              <h4>Belanja</h4>
-              <p>Lorem ipsum dolor sit amet.</p>
-            </div>
-            <div class="col-lg">
-              <img src="img/security	.png" alt="dd" class="float-left" />
-              <h4>Privasi Pesanan</h4>
-              <p>Lorem ipsum dolor sit amet.</p>
+              <p>Pesanan lewat WhatsApp diterima dan diproses kapan saja, kapan pun kamu lapar.</p>
             </div>
           </div>
+          <div class="col-md-4 reveal">
+            <div class="keunggulan-card">
+              <div class="icon-badge icon-badge-navy">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1"/>
+                  <circle cx="20" cy="21" r="1"/>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                </svg>
+              </div>
+              <h4>Pesan Mudah</h4>
+              <p>Cukup kirim chat WhatsApp, pesanan langsung kami siapkan tanpa ribet daftar akun.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="keunggulan-card">
+              <div class="icon-badge icon-badge-amber">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <h4>Privasi Terjaga</h4>
+              <p>Data pesanan hanya antara kamu dan penjual. Tanpa pihak ketiga, tanpa spam.</p>
+            </div>
+          </div>
         </div>
       </div>
-      <!-- Panel Informasi -->
+    </section>
+    <!-- ===== /Keunggulan ===== -->
 
-      <!-- Working Place -->
-      <div class="row working-space">
-        <div class="col-lg-5">
-          <h3>Melayani <span>Pembeli</span> adalah tugas <span>kami</span></h3>
-          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Doloribus est, sapiente quam debitis esse aliquid?</p>
-        </div>
-        <div class="col-lg-6">
-          <br />
-          <img src=" img/penjual_teri.jpg" class="img-fluid rounded" />
+    <!-- ===== Tentang ===== -->
+    <section class="tentang section-pad" id="tentang">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 reveal">
+            <div class="tentang-media">
+              <img src="img/penjual_teri.jpg" alt="Penjual ikan teri menjemur hasil tangkapan" class="img-fluid tentang-img" />
+              <div class="tentang-floating-card">
+                <span class="tentang-floating-num">10+</span>
+                <span class="tentang-floating-label">Tahun Resep Turun-Temurun</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <span class="section-eyebrow">Tentang Kami</span>
+            <h2 class="section-title">Dari Jemur di Pantai, ke Dapur <span class="text-amber">Keluargamu</span></h2>
+            <p class="section-lead">
+              Berawal dari kebiasaan menjemur ikan teri segar hasil laut kampung, kini kami mengolahnya
+              menjadi aneka masakan siap santap yang gurih dan bikin nagih.
+            </p>
+            <p class="section-text">
+              Setiap produk diracik dengan bumbu pilihan, dimasak dalam porsi kecil agar rasanya selalu
+              segar, lalu dikemas rapi supaya tetap renyah sampai ke rumahmu. Cocok untuk lauk harian,
+              bekal, sampai oleh-oleh.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Bahan baku ikan teri segar pilihan
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Dimasak setelah pesanan masuk, bukan stok lama
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+                Kemasan aman, rapi, dan higienis
+              </li>
+            </ul>
+            <a href="#produk" class="btn btn-cta mt-3">Kenali Produk Kami</a>
+          </div>
         </div>
       </div>
-      <!-- Working Place -->
+    </section>
+    <!-- ===== /Tentang ===== -->
 
-      <!-- Manfaat Ikan Teri -->
-      <div class="row manfaat text-center justify-content-center" id="manfaat">
-        <div class="row">
-          <h3>Manfaat Ikan Teri</h3>
+    <!-- ===== Manfaat ===== -->
+    <section class="manfaat section-pad" id="manfaat">
+      <div class="container">
+        <div class="section-head text-center reveal">
+          <span class="section-eyebrow">Kenapa Ikan Teri?</span>
+          <h2 class="section-title">Kecil Ukurannya, <span class="text-amber">Besar Manfaatnya</span></h2>
+          <p class="section-lead mx-auto">Jangan remehkan si kecil ini — di balik tubuhnya yang mungil, ikan teri menyimpan gizi yang luar biasa.</p>
         </div>
-        <div class="row mt-sm-5 justify-content-center">
-          <div class="col-sm-5">
-            <h5>Lorem, ipsum.</h5>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perferendis eaque quis iusto. Iure molestias optio facere veritatis soluta, aspernatur debitis.</p>
+        <div class="row g-4 manfaat-row">
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="manfaat-card">
+              <div class="icon-badge icon-badge-amber">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M2 12h20"/>
+                  <circle cx="12" cy="12" r="9" stroke-dasharray="4 4"/>
+                </svg>
+              </div>
+              <h5>Kaya Protein</h5>
+              <p>Protein tinggi untuk membangun dan memperbaiki jaringan tubuh, pas untuk menu harian keluarga.</p>
+            </div>
           </div>
-          <div class="col-sm-5">
-            <h5>Lorem, ipsum.</h5>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere error id fugit laudantium a, quidem dolore minima possimus repellendus perspiciatis.</p>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="manfaat-card">
+              <div class="icon-badge icon-badge-navy">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+              </div>
+              <h5>Kalsium Tinggi</h5>
+              <p>Dimakan utuh bersama tulangnya, jadi sumber kalsium alami untuk tulang dan gigi yang kuat.</p>
+            </div>
           </div>
-        </div>
-        <div class="row mt-sm-5 justify-content-center">
-          <div class="col-sm-5">
-            <h5>Lorem, ipsum.</h5>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perferendis eaque quis iusto. Iure molestias optio facere veritatis soluta, aspernatur debitis.</p>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="manfaat-card">
+              <div class="icon-badge icon-badge-amber">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                </svg>
+              </div>
+              <h5>Omega-3</h5>
+              <p>Asam lemak omega-3 menjaga kesehatan jantung dan membantu perkembangan otak anak.</p>
+            </div>
           </div>
-          <div class="col-sm-5">
-            <h5>Lorem, ipsum.</h5>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere error id fugit laudantium a, quidem dolore minima possimus repellendus perspiciatis.</p>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="manfaat-card">
+              <div class="icon-badge icon-badge-navy">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23"/>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <h5>Praktis &amp; Hemat</h5>
+              <p>Langsung santap tanpa repot masak, dengan harga bersahabat yang ramah di kantong.</p>
+            </div>
           </div>
         </div>
       </div>
-      <!-- Manfaat Ikan Teri -->
+    </section>
+    <!-- ===== /Manfaat ===== -->
 
-      <!-- Produk  -->
-      <div class="row manfaat justify-content-center" id="produk">
-        <h3>Produk Ikan Teri</h3>
-      </div>
-      <div class="row justify-content-center">
-        <div class="card" style="width: 18rem; float: left; margin: 40px">
-          <img src="img/botok teri.jpg" class="card-img-top" alt="Kemeja Adj" />
-          <div class="card-body">
-            <h5 class="card-title">Botok Teri</h5>
-            <p class="card-text">Rp 10.000,-</p>
-            <a href="https://wa.link/56g7s5" class="btn btn-warning">Detail</a>
-            <a href="https://wa.link/56g7s5" class="btn btn-danger">Beli</a>
-          </div>
+    <!-- ===== Produk ===== -->
+    <section class="produk section-pad" id="produk">
+      <div class="container">
+        <div class="section-head text-center reveal">
+          <span class="section-eyebrow">Produk Kami</span>
+          <h2 class="section-title">Pilih Favoritmu, <span class="text-amber">Kami Siapkan</span></h2>
+          <p class="section-lead mx-auto">Semua produk dimasak fresh setelah pesanan masuk. Klik beli untuk langsung terhubung dengan kami via WhatsApp.</p>
         </div>
-        <div class="card" style="width: 18rem; float: left; margin: 40px">
-          <img src="img/pepes teri.jpg" class="card-img-top" alt="Kemeja Hitam Buffalo" />
-          <div class="card-body">
-            <h5 class="card-title">Pepes Teri</h5>
-            <p class="card-text">Rp 10.000,-</p>
-            <a href="https://wa.link/56g7s5" class="btn btn-warning">Detail</a>
-            <a href="https://wa.link/56g7s5" class="btn btn-danger">Beli</a>
-          </div>
-        </div>
-        <div class="card" style="width: 18rem; float: left; margin: 40px">
-          <img src="img/teri balado.jpeg" class="card-img-top" alt="Kemeja Putih Hitam Garis" />
-          <div class="card-body">
-            <h5 class="card-title">Teri Balado</h5>
-            <p class="card-text">Rp 15.000,-</p>
-            <a href="https://wa.link/56g7s5" class="btn btn-warning">Detail</a>
-            <a href="https://wa.link/56g7s5" class="btn btn-danger">Beli</a>
-          </div>
-        </div>
-        <div class="card" style="width: 18rem; float: left; margin: 40px">
-          <img src="img/rempeyek teri.jpg" class="card-img-top" alt="Kemeja Simeo" />
-          <div class="card-body">
-            <h5 class="card-title">Rempeyek Teri</h5>
-            <p class="card-text">Rp 8.000,-</p>
-            <a href="https://wa.link/56g7s5" class="btn btn-warning">Detail</a>
-            <a href="https://wa.link/56g7s5" class="btn btn-danger">Beli</a>
-          </div>
-        </div>
-      </div>
-      <!-- Produk  -->
 
-      <!-- About Us -->
-      <section class="testimonial" id="about">
+        <div class="row g-4 produk-row">
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="produk-card card h-100">
+              <div class="produk-img-wrap">
+                <img src="img/botok teri.jpg" class="card-img-top produk-img" alt="Botok Teri" />
+                <span class="produk-badge">Best Seller</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Botok Teri</h5>
+                <p class="produk-desc">Teri gurih dibungkus daun pisang dengan bumbu kelapa pedas-manis yang meresap.</p>
+                <p class="produk-harga">Rp 10.000,-</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-cta btn-sm flex-fill">Beli</a>
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-outline-navy btn-sm flex-fill">Detail</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="produk-card card h-100">
+              <div class="produk-img-wrap">
+                <img src="img/pepes teri.jpg" class="card-img-top produk-img" alt="Pepes Teri" />
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Pepes Teri</h5>
+                <p class="produk-desc">Pepes teri pedas dengan aroma daun kemangi, dikukus hingga bumbunya menyatu.</p>
+                <p class="produk-harga">Rp 10.000,-</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-cta btn-sm flex-fill">Beli</a>
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-outline-navy btn-sm flex-fill">Detail</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="produk-card card h-100">
+              <div class="produk-img-wrap">
+                <img src="img/teri balado.jpeg" class="card-img-top produk-img" alt="Teri Balado" />
+                <span class="produk-badge produk-badge-pedas">Pedas Nampol</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Teri Balado</h5>
+                <p class="produk-desc">Teri kering renyah dibalut sambal balado pedas manis yang bikin nambah nasi.</p>
+                <p class="produk-harga">Rp 15.000,-</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-cta btn-sm flex-fill">Beli</a>
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-outline-navy btn-sm flex-fill">Detail</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-xl-3 reveal">
+            <div class="produk-card card h-100">
+              <div class="produk-img-wrap">
+                <img src="img/rempeyek teri.jpg" class="card-img-top produk-img" alt="Rempeyek Teri" />
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Rempeyek Teri</h5>
+                <p class="produk-desc">Keripik renyah bertabur teri utuh, teman paling setia untuk ngemil dan lauk kriuk.</p>
+                <p class="produk-harga">Rp 8.000,-</p>
+                <div class="mt-auto d-flex gap-2">
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-cta btn-sm flex-fill">Beli</a>
+                  <a href="https://wa.link/56g7s5" target="_blank" rel="noopener" class="btn btn-outline-navy btn-sm flex-fill">Detail</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Produk ===== -->
+
+    <!-- ===== Cara Order ===== -->
+    <section class="cara-order section-pad" id="cara-order">
+      <div class="container">
+        <div class="section-head text-center reveal">
+          <span class="section-eyebrow">Cara Order</span>
+          <h2 class="section-title">Pesan Semudah <span class="text-amber">Kirim Chat</span></h2>
+          <p class="section-lead mx-auto">Empat langkah sederhana sampai produk teri favoritmu tiba di depan pintu.</p>
+        </div>
+        <div class="row g-4 cara-row">
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="cara-card">
+              <span class="cara-num">1</span>
+              <h5>Pilih Produk</h5>
+              <p>Lihat daftar produk dan tentukan menu teri favoritmu.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="cara-card">
+              <span class="cara-num">2</span>
+              <h5>Klik Beli / WhatsApp</h5>
+              <p>Klik tombol beli atau hubungi kami langsung lewat WhatsApp.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="cara-card">
+              <span class="cara-num">3</span>
+              <h5>Konfirmasi &amp; Bayar</h5>
+              <p>Kami balas dengan total harga dan cara pembayaran yang mudah.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <div class="cara-card">
+              <span class="cara-num">4</span>
+              <h5>Dikirim ke Rumah</h5>
+              <p>Produk fresh langsung dikirim ke alamatmu, siap disantap.</p>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5 reveal">
+          <a href="https://wa.link/53sbnu" target="_blank" rel="noopener" class="btn btn-cta btn-lg">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.668-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.1 12.1 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+            </svg>
+            Chat WhatsApp Sekarang
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Cara Order ===== -->
+
+    <!-- ===== Testimoni ===== -->
+    <section class="testimoni section-pad" id="testimoni">
+      <div class="container">
         <div class="row justify-content-center">
-          <div class="col-lg-8">
-            <h5>"Lorem ipsum, dolor sit amet consectetur adipisicing elit. Corporis error porro optio aperiam sit itaque."</h5>
+          <div class="col-lg-8 reveal">
+            <div class="testimoni-card">
+              <svg class="testimoni-quote" viewBox="0 0 24 24" width="40" height="40" fill="currentColor">
+                <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+              </svg>
+              <p class="testimoni-text">
+                "Teri kami bukan sekadar lauk. Setiap bungkus adalah hasil kerja keras tangan-tangan
+                kampung yang ingin menghadirkan rasa laut asli ke meja makanmu."
+              </p>
+              <div class="testimoni-person">
+                <img src="img/man.png" alt="Foto pemilik UMKM Teri" class="testimoni-avatar" />
+                <div class="testimoni-meta">
+                  <strong>Reinvy</strong>
+                  <span>Owner UMKM Teri</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
+    <!-- ===== /Testimoni ===== -->
 
-        <div class="row justify-content-center">
-					<div class="col-lg-6 justify-content-center d-flex">
-						<figure class="figure">
-							<img src="img/man.png" class="figure-img img-fluid rounded-circle" alt="Testi1">
-						</figure>
-						<figure class="figure">
-						  <img src="img/man.png" class="figure-img img-fluid rounded-circle utama" alt="Testi1">
-						  <figcaption class="figure-caption">
-							  <h5>Reinvy</h5>
-							  <p>Owner</p>
-						</figure>
-						<figure class="figure">
-							<img src="img/man.png" class="figure-img img-fluid rounded-circle" alt="Testi1">
-						</figure>
-					</div>
-				</div>
-      </section>
-      <!-- About Us -->
-
-      <!-- footer -->
-      <div class="container row footer">
-        <div class="col text-center">
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row gy-4 footer-top">
+          <div class="col-lg-5">
+            <a class="footer-brand" href="#beranda">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 9h8M8 13h6M12 21c-4.4 0-8-3.6-8-8V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v7c0 4.4-3.6 8-8 8Z"/>
+                </svg>
+              </span>
+              UMKM <span class="brand-accent">Teri</span>
+            </a>
+            <p class="footer-desc">
+              Olahan ikan teri homemade yang gurih, renyah, dan selalu fresh. Dibuat dengan
+              resep turun-temurun dan dikirim langsung dari dapur kami ke rumahmu.
+            </p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h6 class="footer-title">Menu</h6>
+            <ul class="footer-links">
+              <li><a href="#tentang">Tentang</a></li>
+              <li><a href="#manfaat">Manfaat</a></li>
+              <li><a href="#produk">Produk</a></li>
+              <li><a href="#cara-order">Cara Order</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-4">
+            <h6 class="footer-title">Hubungi Kami</h6>
+            <ul class="footer-links">
+              <li>
+                <a href="https://wa.link/53sbnu" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.668-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.1 12.1 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+                  </svg>
+                  WhatsApp: klik untuk chat
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.link/53sbnu" target="_blank" rel="noopener">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                  Layanan 24 Jam
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; <span id="tahun"></span> UMKM Teri. All rights reserved.</p>
           <p>Created by Bahrul Ulumul Haq</p>
         </div>
       </div>
-    </div>
-    <!-- end container -->
+    </footer>
+    <!-- ===== /Footer ===== -->
 
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <!-- ===== Tombol WhatsApp Melayang ===== -->
+    <a href="https://wa.link/53sbnu" target="_blank" rel="noopener" class="wa-float" id="waFloat" aria-label="Chat WhatsApp">
+      <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.668-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.1 12.1 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+      </svg>
+    </a>
+    <!-- ===== /Tombol WhatsApp Melayang ===== -->
+
+    <!-- Bootstrap JS (lokal) -->
+    <script src="bootstrap-5.1.3-dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- My JS -->
+    <script>
+      (function () {
+        var nav = document.getElementById('mainNav');
+
+        function onScroll() {
+          if (window.scrollY > 40) {
+            nav.classList.add('nav-scrolled');
+          } else {
+            nav.classList.remove('nav-scrolled');
+          }
+          var wa = document.getElementById('waFloat');
+          if (window.scrollY > 300) {
+            wa.classList.add('wa-visible');
+          } else {
+            wa.classList.remove('wa-visible');
+          }
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+
+        // Auto-close menu mobile setelah link diklik
+        var collapseEl = document.getElementById('navbarNavAltMarkup');
+        var links = collapseEl.querySelectorAll('a');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            if (collapseEl.classList.contains('show')) {
+              var bsCollapse = bootstrap.Collapse.getInstance(collapseEl);
+              if (bsCollapse) bsCollapse.hide();
+            }
+          });
+        });
+
+        // Animasi reveal
+        var revealEls = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+          var observer = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('revealed');
+                  observer.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+          );
+          revealEls.forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          revealEls.forEach(function (el) {
+            el.classList.add('revealed');
+          });
+        }
+
+        // Tahun footer
+        document.getElementById('tahun').textContent = new Date().getFullYear();
+      })();
+    </script>
   </body>
 </html>
